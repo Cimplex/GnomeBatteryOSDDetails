@@ -2,6 +2,6 @@
   "uuid": "battery-osd-details@reuben.local",
   "name": "Battery OSD Details",
   "description": "Adds battery percentage and estimated remaining time to the GNOME battery OSD.",
-  "shell-version": ["48", "49", "50"],
+  "shell-version": ["48", "49", "50", "51"],
   "version": 1
 }
